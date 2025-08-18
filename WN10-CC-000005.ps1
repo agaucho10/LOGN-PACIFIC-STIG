@@ -3,11 +3,8 @@
     Enforces STIG compliance by setting the registry key and logging applicability (Compliant or Not Applicable if no camera is present).
 
 .DESCRIPTION
-    Sets the following policies:
-    - Account lockout threshold to 10 invalid logon attempts
-    - Account lockout duration to 15 minutes
-    - Reset account lockout counter after 15 minutes
-    - Enables Administrator account lockout (Windows 10 22H2+)
+    Sets the following policy:
+    - Disables camera access from the lock screen to prevent unauthorized use
 
 .NOTES
     Author          : Abdoulaye CAMARA
