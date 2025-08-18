@@ -30,9 +30,9 @@
 #>
 
 # Registry path and value
-$RegPath = 'HKCU:\Control Panel\Desktop'
-$RegName = 'ScreenSaveUsePassword'
-$RegValue = '1'
+$RegPath = 'HKLM:\SOFTWARE\Policies\Microsoft\Power\PowerSettings\0e796bdb-100d-47d6-a2d5-f7d2daa51f51'
+$RegName = 'DCSettingIndex'
+$RegValue = 1
 
 # Ensure registry path exists
 if (!(Test-Path $RegPath)) {
@@ -40,8 +40,8 @@ if (!(Test-Path $RegPath)) {
 }
 
 # Apply the registry value
-Set-ItemProperty -Path $RegPath -Name $RegName -Value $RegValue
+Set-ItemProperty -Path $RegPath -Name $RegName -Value $RegValue -Type DWord
 
 # Confirm the setting
-$actual = (Get-ItemProperty -Path $RegPath -Name $RegName).$RegName
-Write-Host "ScreenSaveUsePassword is now set to $actual"
+$actual = (Get-ItemProperty -Path $RegPath -Name $RegName -ErrorAction SilentlyContinue).$RegName
+Write-Host "DCSettingIndex is now set to $actual"
