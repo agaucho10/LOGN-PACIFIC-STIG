@@ -31,8 +31,8 @@
 
 # Registry path and value
 $RegPath = 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\System'
-$RegName = 'EnableLUA'
-$RegValue = 1
+$RegName = 'ConsentPromptBehaviorUser'
+$RegValue = 0
 
 # Ensure registry path exists
 if (!(Test-Path $RegPath)) {
@@ -44,4 +44,4 @@ Set-ItemProperty -Path $RegPath -Name $RegName -Value $RegValue -Type DWord
 
 # Confirm the setting
 $actual = (Get-ItemProperty -Path $RegPath -Name $RegName).$RegName
-Write-Host "EnableLUA is now set to $actual"
+Write-Host "ConsentPromptBehaviorUser is now set to $actual"
