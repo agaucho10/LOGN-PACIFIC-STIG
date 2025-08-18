@@ -8,7 +8,7 @@
 
 .NOTES
     Author          : Abdoulaye CAMARA
-    LinkedIn        : linkedin.com/in/abdoulaye-camara
+    LinkedIn        : linkedin.com/in/cabdoulaye.fr@gmail.com
     GitHub          : github.com/abdoucama10
     Date Created    : 2025-08-18
     Last Modified   : 2025-08-18
